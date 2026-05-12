@@ -1,0 +1,89 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+body {
+  background-color: #f0f0f0;
+  display: flex;
+  justify-content: center;
+  margin-top: 20vh;
+}
+.block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 1px solid #000;
+  background-color: #fff;
+  max-width: max-content;
+  max-height: max-content;
+  padding: 30px;
+  box-shadow: 0px 2px 30px rgb(212, 197, 197);
+  border-radius: 5px;
+}
+#heading {
+  font-weight: bold;
+  color: brown;
+  font-family: Cambria;
+  margin-bottom: 5px;
+}
+.wrapper {
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#note {
+  padding: 4px 8px;
+  border: 2px solid grey;
+  border-radius: 2px;
+  margin-right: 10px;
+}
+#note:focus {
+  outline: none;
+  border-color: #5e3370;
+}
+#add {
+  padding: 4px;
+  background-color: #512067;
+  color: #fff;
+  height: 100%;
+  border-style: none;
+  border-radius: 2px;
+  height: fit-content;
+}
+#add:hover {
+  cursor: pointer;
+  background-color: purple;
+  opacity: 0.5;
+  transition: 0.25s;
+}
+#output {
+  margin-top: 5px;
+  color: grey;
+  align-self: flex-start;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+}
+.delete-btn {
+  padding: 4px;
+  border-style: none;
+  border-radius: 2px;
+  background-color: #a52a2a;
+  color: #fff;
+}
+.delete-btn:hover {
+  cursor: pointer;
+  background-color: chocolate;
+  opacity: 0.7;
+  transition: 0.25s;
+}
+h4 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 3px;
+  gap: 50px;
+}
